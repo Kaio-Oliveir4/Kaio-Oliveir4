@@ -22,19 +22,6 @@
 
 I'm a **QA Analyst at Cardway**, a payments company in São Paulo, Brazil. I test **web systems, mobile apps and POS terminals** (card machines), combining manual testing with end-to-end automation in **Playwright + TypeScript**. I also use **Claude** (MCP, Skills, Hooks and Spec-Driven Development) to automate QA tasks and work faster.
 
-```ts
-const kaio = {
-  role: "QA Analyst",
-  company: "Cardway",
-  testing: ["web", "mobile", "POS terminals"],
-  automation: ["Playwright", "TypeScript"],
-  api: ["Postman"],
-  databases: ["Oracle", "PostgreSQL"],
-  ai: ["Claude", "MCP", "Skills", "Hooks", "SDD"],
-  currentlyLearning: "test automation and AI applied to software quality",
-};
-```
-
 ## 🛠️ Tech stack
 
 <p align="center">
